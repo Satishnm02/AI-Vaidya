@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Vector DB (auto-generated, do not commit)
+backend/chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+*.pdf
