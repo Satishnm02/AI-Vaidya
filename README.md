@@ -179,18 +179,6 @@ Both are completely free with no credit card required.
 #    GEMINI_API_KEY = your_key
 # 4. App goes live instantly
 ```
-
----
-
-## 📊 Hackathon Evaluation Coverage
-
-| Criteria | Implementation | Score Target |
-|---|---|---|
-| **Innovation 25%** | Vision AI + RAG + Voice + Prakriti — unique combination | 25/25 |
-| **Technical 25%** | Full RAG pipeline + Gemini Vision + multi-language | 25/25 |
-| **Accuracy 25%** | Strict no-hallucination prompts + source citations | 25/25 |
-| **UI/UX 25%** | 3D animations + 6 pages + responsive + accessible | 25/25 |
-
 ---
 
 ## ⚠️ Important Notes
