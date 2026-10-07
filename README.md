@@ -14,9 +14,9 @@ AI Vaidya is a production-ready, full-stack **Retrieval-Augmented Generation (RA
 ```
 ai-vaidya/
 ├── frontend/
-│   ├── index.html           ← HTML structure (6 pages)
+│   ├── index.html           
 │   ├── css/
-│   │   └── style.css        ← All styles (1200+ lines)
+│   │   └── style.css        
 │   └── js/
 │       ├── utils.js         ← Shared helpers (page switch, toast, progress)
 │       ├── three-bg.js      ← Three.js 3D floating background
